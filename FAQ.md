@@ -22,4 +22,5 @@ SwaggerUIBundle({
     HideTopbarPlugin
   ],
   layout: "StandaloneLayout"
-})```
+})
+```
