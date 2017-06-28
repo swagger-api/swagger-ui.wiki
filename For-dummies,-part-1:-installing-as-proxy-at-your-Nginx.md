@@ -1,3 +1,5 @@
+&nbsp; &nbsp;(all Linux instructions supposing UBUNTU 16 LTS)
+
 As showed at README, section [How to run/Easy start! Docker](https://github.com/swagger-api/swagger-ui#easy-start--docker), you need only two commands,
 
 ```sh
