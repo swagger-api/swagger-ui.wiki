@@ -14,7 +14,7 @@ Expected Response (Failed):  {"message":"Institution type failed to create!","st
 
 
 **2. Add institution**
-Endpoint: https://196.6.103.40/selfservicews/ws/tx/addinstitution/{institutiontype}/{institutionname}/{code}")
+Endpoint: https://196.6.103.40/selfservicews/ws/tx/addinstitution/{institutiontype}/{institutionname}/{code}
 e.g:      https://196.6.103.40/selfservicews/ws/tx/addinstitution/17/datamax/923
 
 Expected Response (Success):  {"message":"OK","status":"200"}
@@ -23,4 +23,21 @@ Expected Response (Success):  {"message":"OK","status":"200"}
 ### ### ## # **### **3. Add role****
 
 
+
+1.2   Services
+1.   Add service
+Endpoint:   https://196.6.103.40/selfservicews/ws/tx/addservice/{servicename}/{serviceurl}/{servicedescription}
+e.g:        https://196.6.103.40/selfservicews/ws/tx/addservice/epcosssssss222/https%3A%2F%2Fedmms.nibss-plc.com.ng%2FeDocumentMgr/testing
+
+Note: URL string should be encoded before passing.
+
+https://196.6.103.40/selfservicews/ws/tx/addservice/epcosssssss222/https%3A%2F%2Fedmms.nibss-plc.com.ng%2FeDocumentMgr/testing
+
+Expected Result: {"code":"epco-2019-09-04-015019","message":"Service successfully created!","status":"200"}
+
+2.   Edit service
+
+Endpoint:   https://196.6.103.40/selfservicews/ws/tx/addservice/{servicename}/{serviceurl}/{servicedescription}
+
+e.g.  https://196.6.103.40/selfservicews/ws/tx/editservice/epco20190904113854/EPCOSI/https%3A%2F%2Fedmms.nibss-plc.com.ng%2FeDocumentMgr/testing
 
