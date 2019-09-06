@@ -26,18 +26,21 @@ Expected Response (Success):  {"message":"OK","status":"200"}
 
 1.2   Services
 1.   Add service
-Endpoint:   https://196.6.103.40/selfservicews/ws/tx/addservice/{servicename}/{serviceurl}/{servicedescription}
-e.g:        https://196.6.103.40/selfservicews/ws/tx/addservice/epcosssssss222/https%3A%2F%2Fedmms.nibss-plc.com.ng%2FeDocumentMgr/testing
+Endpoint:   https://196.6.103.40/selfservicews/ws/tx/addservice
 
-Note: URL string should be encoded before passing.
+Sample Request:
+{"serviceName": "EPCCOS","serviceUrl":"https://apps.nibss-plc.com.ng/EPCCOS",
+"serviceDescription":"testing"}
 
-https://196.6.103.40/selfservicews/ws/tx/addservice/epcosssssss222/https%3A%2F%2Fedmms.nibss-plc.com.ng%2FeDocumentMgr/testing
-
-Expected Result: {"code":"epco-2019-09-04-015019","message":"Service successfully created!","status":"200"}
+Expected Result: {
+    "code": "EPCC-2019-09-06-120227",
+    "message": "Service successfully created!",
+    "status": "200"
+}
 
 2.   Edit service
 
-Endpoint:   https://196.6.103.40/selfservicews/ws/tx/addservice/{servicename}/{serviceurl}/{servicedescription}
+Endpoint:   https://196.6.103.40/selfservicews/ws/tx/editservice
 
 e.g.  https://196.6.103.40/selfservicews/ws/tx/editservice/epco20190904113854/EPCOSI/https%3A%2F%2Fedmms.nibss-plc.com.ng%2FeDocumentMgr/testing
 
