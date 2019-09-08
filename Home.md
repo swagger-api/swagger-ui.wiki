@@ -32,7 +32,8 @@ Sample Request:
 {"serviceName": "EPCCOS","serviceUrl":"https://apps.nibss-plc.com.ng/EPCCOS",
 "serviceDescription":"testing"}
 
-Expected Result: {
+Expected Result: 
+{
     "code": "EPCC-2019-09-06-120227",
     "message": "Service successfully created!",
     "status": "200"
@@ -40,7 +41,18 @@ Expected Result: {
 
 2.   Edit service
 
-Endpoint:   https://196.6.103.40/selfservicews/ws/tx/editservice
+Endpoint:   https://196.6.103.40/selfservicews/ws/tx/editservicenew
 
 e.g.  https://196.6.103.40/selfservicews/ws/tx/editservice/epco20190904113854/EPCOSI/https%3A%2F%2Fedmms.nibss-plc.com.ng%2FeDocumentMgr/testing
 
+3.   Delete service
+Endpoint:   https://196.6.103.40/selfservicews/ws/tx/deleteservice
+
+Sample Request:
+{"serviceCode": "EPCC-2019-09-06-031056"}
+
+Expected Result:
+{
+    "message": "Service successfully deleted!!",
+    "status": "200"
+}
