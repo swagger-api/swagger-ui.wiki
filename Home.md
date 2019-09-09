@@ -41,9 +41,16 @@ Expected Result:
 
 2.   Edit service
 
-Endpoint:   https://196.6.103.40/selfservicews/ws/tx/editservicenew
+Endpoint:   https://196.6.103.40/selfservicews/ws/tx/editservice
 
-e.g.  https://196.6.103.40/selfservicews/ws/tx/editservice/epco20190904113854/EPCOSI/https%3A%2F%2Fedmms.nibss-plc.com.ng%2FeDocumentMgr/testing
+Sample Request:
+{"serviceCode": "ASV -2019-09-09-113208", "serviceName":"ASV Portal 2"}
+
+Expected Result:
+{
+    "message": "Service successfully edit!",
+    "status": "200"
+}
 
 3.   Delete service
 Endpoint:   https://196.6.103.40/selfservicews/ws/tx/deleteservice
