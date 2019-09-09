@@ -44,7 +44,11 @@ Expected Result:
 Endpoint:   https://196.6.103.40/selfservicews/ws/tx/editservice
 
 Sample Request:
-{"serviceCode": "ASV -2019-09-09-113208", "serviceName":"ASV Portal 2"}
+Field (name): {"serviceCode": "ASV -2019-09-09-113208", "fieldName":"name","fieldNewValue":"ASV Portal test3"}
+
+Field (url):  {"serviceCode": "ASV -2019-09-09-113208", "fieldName":"url","fieldNewValue":"https://docs.spring.io/spring-boot/docs/2.2.0.M5/reference/html/getting-started.html#getting-started"}
+
+Field (description): {"serviceCode": "ASV -2019-09-09-113208", "fieldName":"description","fieldNewValue":"testing!testing!!"}
 
 Expected Result:
 {
