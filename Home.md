@@ -67,3 +67,14 @@ Expected Result:
     "message": "Service successfully deleted!!",
     "status": "200"
 }
+
+4. Send feedback mail
+Endpoint:   https://196.6.103.40/selfservicews/ws/tx/sendemail
+
+Sample Request:
+{"mailTo": "bankyalani@gmail.com","subject":"Customer Feedback", "body":"Please give us an API for eDMMS"}
+
+Expected Result:
+{
+    "status": "200"
+}
