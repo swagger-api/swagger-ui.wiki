@@ -72,7 +72,7 @@ Expected Result:
 Endpoint:   https://196.6.103.40/selfservicews/ws/tx/sendemail
 
 Sample Request:
-{"mailTo": "bankyalani@gmail.com","subject":"Customer Feedback", "body":"Please give us an API for eDMMS"}
+{"senderName":"banky","mailTo": "bankyalani@gmail.com","subject":"Customer Feedback", "body":"Please give us an API for eDMMS"}
 
 Expected Result:
 {
