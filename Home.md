@@ -1,106 +1,80 @@
-The API doc for NIBSS self service portal (Work still in progress)
-
-**Base URI**
-https://196.6.103.40/selfservicews/ws/tx
-
-1. Institution type
-**1.1 Add institution type**
-Endpoint: https://196.6.103.40/selfservicews/ws/tx/addinstitutiontype/{institutiontypename}
-e.g:      https://196.6.103.40/selfservicews/ws/tx/addinstitutiontype/registrar
-
-Expected Response (Success):  {"code":"registrar-2019-09-03-030435","message":"OK","status":"200"}
-
-Expected Response (Failed):  {"message":"Institution type failed to create!","status":"500"}
-
-**1.2. Edit institution type
-Endpoint: 
-e.g
-
-**1.3. Delete institution type
-Endpoint:
-e.g
-
-1.4. Fetch institution type
-Endpoint:
 
 
 
-2. Institution
-**2.1 Add institution**
-Endpoint: https://196.6.103.40/selfservicews/ws/tx/addinstitution/{institutiontype}/{institutionname}/{code}
-e.g:      https://196.6.103.40/selfservicews/ws/tx/addinstitution/17/datamax/923
+Endpoint	URL	Action (GET,POST,PUT,PATCH,DELETE)	Payload	Success	Error
+Base URI https://196.6.103.40/selfservicews/ws/tx
 
-Expected Response (Success):  {"message":"OK","status":"200"}
-**2.2 Edit institution 
-Endpoint:   https
-e.g
-
-2.3   Delete institution
-Endpoint:
-e.g:
+Add service	https://196.6.103.40/selfservicews/ws/tx/addservice
+POST	{
+"serviceName": "EPCCOS",
+"serviceUrl":"https://apps.nibss-plc.com.ng/EPCCOS", "serviceDescription":"testing"
+}	200 OK
 
 
-2.4  Fetch institution
-Endpoint
-e.g
+{ "code": "EPCC-2019-09-06-120227", "message": "Service successfully created!", "status": "200" }
+	400 Bad Request
 
+Edit service	https://196.6.103.40/selfservicews/ws/tx/editservice
+	POST	Field (name): {"serviceCode": "ASV -2019-09-09-113208", "fieldName":"name","fieldNewValue":"ASV Portal test3"}
 
-### ### ## # **### **3. Add role****
+Field (url): {"serviceCode": "ASV -2019-09-09-113208", "fieldName":"url","fieldNewValue":"https://docs.spring.io/spring-boot/docs/2.2.0.M5/reference/html/getting-started.html#getting-started"}
 
-** 
+Field (description): {"serviceCode": "ASV -2019-09-09-113208", "fieldName":"description","fieldNewValue":"testing!testing!!"}	200 OK
 
+{ "message": "Service successfully edit!", "status": "200" }	400 Bad Request
 
-1.2   Services
-1.   Add service
-Endpoint:   https://196.6.103.40/selfservicews/ws/tx/addservice
+Delete service	https://196.6.103.40/selfservicews/ws/tx/deleteservice
+	DELETE	{"serviceCode": "EPCC-2019-09-06-031056"}	200 OK
 
-Sample Request:
-{"serviceName": "EPCCOS","serviceUrl":"https://apps.nibss-plc.com.ng/EPCCOS",
-"serviceDescription":"testing"}
+{ "message": "Service successfully deleted!!", "status": "200" }	400 Bad Request
 
-Expected Result: 
-{
-    "code": "EPCC-2019-09-06-120227",
-    "message": "Service successfully created!",
+Send Customer feedback	https://196.6.103.40/selfservicews/ws/tx/sendemail	POST	{"senderName":"banky","mailTo": "bankyalani@gmail.com","subject":"Customer Feedback", "body":"Please give us an API for eDMMS"}	{
     "status": "200"
 }
+	
+Add institution type 	https://196.6.103.40/selfservicews/ws/tx/addinstitutiontype/{institutiontypename} 
 
-2.   Edit service
+e.g: https://196.6.103.40/selfservicews/ws/tx/addinstitutiontype/registrar
+POST	{
+"institutionTypeName": "Bank”
+}	200 OK
 
-Endpoint:   https://196.6.103.40/selfservicews/ws/tx/editservice
+{"code":"bank-2019-09-30-030435","message":"OK","status":"200"}
+	400 Bad Request
 
-Sample Request:
-Field (name): {"serviceCode": "ASV -2019-09-09-113208", "fieldName":"name","fieldNewValue":"ASV Portal test3"}
+{"message":"Institution type failed to create!","status":"400"}
+Edit institution type	https://196.6.103.40/selfservicews/ws/tx/editinstitutiontype
+	POST	Field (name): {"institutiontypeCode": " bank-2019-09-30-030435", "fieldName":"name","fieldNewValue":"Commercial Bank"}
 
-Field (url):  {"serviceCode": "ASV -2019-09-09-113208", "fieldName":"url","fieldNewValue":"https://docs.spring.io/spring-boot/docs/2.2.0.M5/reference/html/getting-started.html#getting-started"}
+	200 OK
 
-Field (description): {"serviceCode": "ASV -2019-09-09-113208", "fieldName":"description","fieldNewValue":"testing!testing!!"}
+{ "message": "Institution type successfully edited!", "status": "200" }	400 Bad Request
 
-Expected Result:
-{
-    "message": "Service successfully edit!",
-    "status": "200"
-}
+Delete institution type	https://196.6.103.40/selfservicews/ws/tx/deleteinstitutiontype
+	DELETE	{"institutiontypeCode": " bank-2019-09-30-030435"}	200 OK
 
-3.   Delete service
-Endpoint:   https://196.6.103.40/selfservicews/ws/tx/deleteservice
+{ "message": "Institution type successfully deleted!!", "status": "200" }	400 Bad Request
 
-Sample Request:
-{"serviceCode": "EPCC-2019-09-06-031056"}
+Add institution	https://196.6.103.40/selfservicews/ws/tx/addinstitution
+POST	{
+"institutionName": "GTB",
+" institutiontypeCode ":" bank-2019-09-30-030435"
+}	200 OK
 
-Expected Result:
-{
-    "message": "Service successfully deleted!!",
-    "status": "200"
-}
 
-4. Send feedback mail
-Endpoint:   https://196.6.103.40/selfservicews/ws/tx/sendemail
+{ "code": "GTB-2019-09-30-030435", "message": "Bank successfully created!", "status": "200" }
+	400 Bad Request
 
-Sample Request:
-{"senderName":"banky","mailTo": "bankyalani@gmail.com","subject":"Customer Feedback", "body":"Please give us an API for eDMMS"}
+Edit institution	https://196.6.103.40/selfservicews/ws/tx/editinstitution
+	POST	Field (name): {"GTB-2019-09-30-030435", "fieldName":" institutionName ","fieldNewValue":"Guaranty Trust Bank"}
 
-Expected Result:
-{
-    "status": "200"
-}
+	200 OK
+
+{ "message": "Institution successfully edited!", "status": "200" }	400 Bad Request
+
+Delete institution	https://196.6.103.40/selfservicews/ws/tx/deleteinstitution
+	DELETE	{"institutionCode": " GTB-2019-09-30-030435"}	200 OK
+
+{ "message": "Institution successfully deleted!!", "status": "200" }	400 Bad Request
+
+
