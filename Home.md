@@ -1,1 +1,1 @@
-Welcome to the swagger-ui wiki!
+Welcome to the **SwaggerUI** wiki!
