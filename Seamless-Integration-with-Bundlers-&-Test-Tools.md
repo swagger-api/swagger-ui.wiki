@@ -1,0 +1,35 @@
+In this page we will explore how to seamlessly integrate SwaggerUI with various **bundlers** and **testing tools** to streamline the development process.
+
+### Vite.js
+
+[Vite.js](https://vitejs.dev/) is a next-generation front-end development build tool that offers lightning-fast performance by leveraging native ES modules and providing a feature-rich development environment with hot module replacement and optimized production builds.
+
+| GitHub repository  | description  |
+|---|---|
+| https://github.com/char0n/swagger-ui-vite  | [swagger-ui-react](https://www.npmjs.com/package/swagger-ui-react) + Vite.js  |
+| https://github.com/char0n/swagger-ui-vite-dist | SwaggerUI dist fragments used within [Vue.js](https://vuejs.org/) components and built by Vite.js |
+
+### Parcel.js
+
+[Parcel.js](https://parceljs.org/) is the zero configuration build tool.
+
+| GitHub repository  | description  |
+|---|---|
+| https://github.com/char0n/swagger-ui-parcel/tree/swagger-ui | [swagger-ui](https://www.npmjs.com/package/swagger-ui-react) with Parcel.js |
+| https://github.com/char0n/swagger-ui-parcel/tree/swagger-ui-react | [swagger-ui-react](https://www.npmjs.com/package/swagger-ui-react) with Parcel.js |
+
+### Next.js
+
+[Next.js](https://nextjs.org/) is the React Framework for the Web.
+
+| GitHub repository  | description  |
+|---|---|
+| https://github.com/char0n/swagger-ui-nextjs | [swagger-ui-react](https://www.npmjs.com/package/swagger-ui-react) with Next.js |
+
+### Jest.js
+
+[Jest](https://jestjs.io/) is a delightful JavaScript Testing Framework with a focus on simplicity.
+
+| GitHub repository  | description  |
+|---|---|
+| https://github.com/char0n/swagger-ui-nextjs | [swagger-ui](https://www.npmjs.com/package/swagger-ui) and [swagger-ui-react](https://www.npmjs.com/package/swagger-ui-react) with Jest.js |
