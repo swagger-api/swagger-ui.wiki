@@ -26,6 +26,10 @@ In this page we will explore how to seamlessly integrate SwaggerUI with various 
 |---|---|
 | https://github.com/char0n/swagger-ui-nextjs | [swagger-ui-react](https://www.npmjs.com/package/swagger-ui-react) with Next.js |
 
+GitHub issues specific to Next.js support:
+- [#7970](https://github.com/swagger-api/swagger-ui/issues/7970)
+- [#8245](https://github.com/swagger-api/swagger-ui/issues/8245)
+
 ### Jest.js
 
 [Jest](https://jestjs.io/) is a delightful JavaScript Testing Framework with a focus on simplicity.
