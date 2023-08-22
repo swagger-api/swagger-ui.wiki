@@ -37,3 +37,13 @@ GitHub issues specific to Next.js support:
 | GitHub repository  | description  |
 |---|---|
 | https://github.com/char0n/swagger-ui-nextjs | [swagger-ui](https://www.npmjs.com/package/swagger-ui) and [swagger-ui-react](https://www.npmjs.com/package/swagger-ui-react) with Jest.js |
+
+### Create React App
+
+[Create React App](https://create-react-app.dev/) is an officially supported way to create single-page React applications. It offers a modern build setup with no configuration.
+
+| GitHub repository  | description  |
+|---|---|
+| https://github.com/char0n/swagger-ui-cra | [swagger-ui-react](https://www.npmjs.com/package/swagger-ui-react) with Create React App |
+
+> WARNING: Create React App has been abandoned by Facebook/Meta and is no longer mantained.
