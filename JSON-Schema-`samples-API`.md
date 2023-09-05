@@ -1,0 +1,1 @@
+This page explains how to use `samples API` in a static way, without full instantiation of **SwaggerUI**. `samples API` is an API that is responsible for transforming [JSON Schema Draft 4/5](https://json-schema.org/specification-links.html#draft-5) and [JSON Schema Draft 2020-12 to](https://json-schema.org/specification-links.html#2020-12) POJOs, JSON, YAML or XML.
