@@ -62,9 +62,9 @@ jsonSchema5: {
 jsonSchema202012: {
   sampleFromSchema,
   sampleFromSchemaGeneric,
-  sampleEncoderAPI: encoderAPI,
-  sampleFormatAPI: formatAPI,
-  sampleMediaTypeAPI: mediaTypeAPI,
+  sampleEncoderAPI,
+  sampleFormatAPI,
+  sampleMediaTypeAPI,
   createXMLExample,
   memoizedSampleFromSchema,
   memoizedCreateXMLExample,
