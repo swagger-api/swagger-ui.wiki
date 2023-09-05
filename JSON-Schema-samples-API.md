@@ -12,6 +12,7 @@ const system = new SwaggerUI.System({
   ],
   presets: [],
 }).getSystem();
+
 system.fn.jsonSchema5.getJsonSampleSchema({ type: "object", properties: { a: { type: "string" }} });
 system.fn.jsonSchema202012.getJsonSampleSchema({ type: "object", properties: { a: { type: "string" }} });
 ```
@@ -29,6 +30,7 @@ const system = new SwaggerUI.System({
   ],
   presets: [],
 }).getSystem();
+
 system.fn.jsonSchema5.getJsonSampleSchema({ type: "object", properties: { a: { type: "string" }} });
 system.fn.jsonSchema202012.getJsonSampleSchema({ type: "object", properties: { a: { type: "string" }} });
 ```
