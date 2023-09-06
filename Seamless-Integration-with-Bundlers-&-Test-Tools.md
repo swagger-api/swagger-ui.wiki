@@ -1,5 +1,13 @@
 In this page we will explore how to seamlessly integrate SwaggerUI with various **bundlers** and **testing tools** to streamline the development process.
 
+### Webpack@5
+
+[Webpack@5](https://webpack.js.org/) webpack is a static module bundler for modern JavaScript applications.
+
+| GitHub repository  | description  |
+|---|---|
+| https://github.com/char0n/swagger-ui-webpack | [swagger-ui](https://www.npmjs.com/package/swagger-ui) and [swagger-ui-react](https://www.npmjs.com/package/swagger-ui-react) with Webpack@5 |
+
 ### Vite.js
 
 [Vite.js](https://vitejs.dev/) is a next-generation front-end development build tool that offers lightning-fast performance by leveraging native ES modules and providing a feature-rich development environment with hot module replacement and optimized production builds.
