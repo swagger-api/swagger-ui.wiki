@@ -47,3 +47,12 @@ GitHub issues specific to Next.js support:
 | https://github.com/char0n/swagger-ui-cra | [swagger-ui-react](https://www.npmjs.com/package/swagger-ui-react) with Create React App |
 
 > WARNING: Create React App has been abandoned by Facebook/Meta and is no longer mantained.
+
+### Nuxt@3
+
+[Nuxt@3](https://nuxt.com/) is the Intuitive Web Framework. 
+
+| GitHub repository  | description  |
+|---|---|
+| https://github.com/char0n/swagger-ui-nuxt | [swagger-ui-react](https://www.npmjs.com/package/swagger-ui-react) with Nuxt@3 |
+
