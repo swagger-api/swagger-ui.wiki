@@ -44,7 +44,7 @@ GitHub issues specific to Next.js support:
 
 | GitHub repository  | description  |
 |---|---|
-| https://github.com/char0n/swagger-ui-nextjs | [swagger-ui](https://www.npmjs.com/package/swagger-ui) and [swagger-ui-react](https://www.npmjs.com/package/swagger-ui-react) with Jest.js |
+| https://github.com/char0n/swagger-ui-jest | [swagger-ui](https://www.npmjs.com/package/swagger-ui) and [swagger-ui-react](https://www.npmjs.com/package/swagger-ui-react) with Jest.js |
 
 ### Create React App
 
