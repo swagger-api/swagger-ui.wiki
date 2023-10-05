@@ -33,6 +33,7 @@ In this page we will explore how to seamlessly integrate SwaggerUI with various 
 | GitHub repository  | description  |
 |---|---|
 | https://github.com/char0n/swagger-ui-nextjs | [swagger-ui-react](https://www.npmjs.com/package/swagger-ui-react) with Next.js |
+| https://github.com/char0n/swagger-ui-nextjs-typescript | [swagger-ui-react](https://www.npmjs.com/package/swagger-ui-react) + TypeScript with Next.js
 
 GitHub issues specific to Next.js support:
 - [#7970](https://github.com/swagger-api/swagger-ui/issues/7970)
