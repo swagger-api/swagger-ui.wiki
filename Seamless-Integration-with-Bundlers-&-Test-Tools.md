@@ -65,3 +65,10 @@ GitHub issues specific to Next.js support:
 |---|---|
 | https://github.com/char0n/swagger-ui-nuxt | [swagger-ui-react](https://www.npmjs.com/package/swagger-ui-react) with Nuxt@3 |
 
+### esbuild
+
+[esbuild](https://esbuild.github.io/) is an extremely fast bundler for the web. 
+
+| GitHub repository  | description  |
+|---|---|
+| https://github.com/char0n/swagger-ui-esbuild | [swagger-ui-react](https://www.npmjs.com/package/swagger-ui-react) with esbuild |
