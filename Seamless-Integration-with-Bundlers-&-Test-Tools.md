@@ -72,3 +72,12 @@ GitHub issues specific to Next.js support:
 | GitHub repository  | description  |
 |---|---|
 | https://github.com/char0n/swagger-ui-esbuild | [swagger-ui-react](https://www.npmjs.com/package/swagger-ui-react) with esbuild |
+
+
+### remix
+
+[Remix](https://remix.run/) is a full stack web framework that lets you focus on the user interface and work back through web standards to deliver a fast, slick, and resilient user experience.
+
+| GitHub repository  | description  |
+|---|---|
+| https://github.com/char0n/swagger-ui-remix | [swagger-ui-react](https://www.npmjs.com/package/swagger-ui-react) with remix |
