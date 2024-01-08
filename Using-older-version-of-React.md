@@ -7,7 +7,7 @@ Let's say I'm my application integrates with _swagger-ui_ npm package and uses [
 
 ### npm
 
-In order to inform `swagger-ui` npm package that I require it to use my React version I need to use [npm overrides](https://docs.npmjs.com/cli/v9/configuring-npm/package-json#overrides).
+In order to inform `swagger-ui` npm package that I require it to use my React version, I need to use [npm overrides](https://docs.npmjs.com/cli/v9/configuring-npm/package-json#overrides).
 
 ```json
 {
@@ -47,7 +47,7 @@ It works the same for _swagger-ui-react_ npm package:
 
 ### yarn
 
-In order to inform `swagger-ui` npm package that I require it to use my specific React version I need to use [yarm resolutions](https://yarnpkg.com/cli/set/resolution).
+In order to inform `swagger-ui` npm package that I require it to use my specific React version, I need to use [yarm resolutions](https://yarnpkg.com/cli/set/resolution).
 
 
 ```json
