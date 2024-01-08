@@ -42,7 +42,7 @@ It works the same for _swagger-ui-react_ npm package:
 ```
 
 > [!NOTE]  
-> The React and ReactDOM override is defined as a reference to the dependency.
+> The React and ReactDOM override are defined as a reference to the dependency.
 
 
 ### yarn
