@@ -44,7 +44,7 @@ It works the same for _swagger-ui-react_ npm package:
 ```
 
 > [!NOTE]  
-> The React and ReactDOM override are defined as a reference to the dependency.
+> The React and ReactDOM override are defined as a reference to the dependency. Since _react-redux@9_ only supports `React >= 18`, we need to use _react-redux@8_.
 
 
 ### yarn
