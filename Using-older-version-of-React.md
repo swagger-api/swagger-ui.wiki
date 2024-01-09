@@ -3,7 +3,7 @@
 
 By default [swagger-ui](https://www.npmjs.com/package/swagger-ui) and [swagger-ui-react](https://www.npmjs.com/package/swagger-ui) npm packages come with latest version of [React@18](https://react.dev/blog/2022/03/29/react-v18). It's possible to use both _swagger-ui_ and _swagger-ui-react_ npm packages with older version of React. 
 
-Let's say I'm my application integrates with _swagger-ui_ npm package and uses [React@17.0.2](https://www.npmjs.com/package/react/v/17.0.2). 
+Let's say my application integrates with _swagger-ui_ npm package and uses [React@17.0.2](https://www.npmjs.com/package/react/v/17.0.2). 
 
 ### npm
 
