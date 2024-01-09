@@ -61,7 +61,7 @@ In order to inform `swagger-ui` npm package that I require it to use my specific
   "resolutions": {
     "swagger-ui/react": "17.0.2",
     "swagger-ui/react-dom": "17.0.2",
-    "react-redux": "^8"
+    "swagger-ui/react-redux": "^8"
   }
 }
 ```
@@ -77,7 +77,7 @@ It works the same for _swagger-ui-react_ npm package:
   "resolutions": {
     "swagger-ui-react/react": "17.0.2",
     "swagger-ui-react/react-dom": "17.0.2",
-    "react-redux": "^8"
+    "swagger-ui-react/react-redux": "^8"
   }
 }
 ```
