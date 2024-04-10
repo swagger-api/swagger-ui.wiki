@@ -1,4 +1,4 @@
-### Monaco Editor as Syntax Highlighter
+### Syntax Highlighter - MonacoEditor
 
 
 ***
