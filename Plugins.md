@@ -4,6 +4,7 @@
 ***
 
 Author: https://github.com/nojaf
+
 Description: Using Monaco Editor as a Syntax Highlighter.
 
 ***
