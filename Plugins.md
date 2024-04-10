@@ -1,6 +1,13 @@
 ### Monaco Editor as Syntax Highlighter
 
-author: https://github.com/nojaf
+
+***
+
+Author: https://github.com/nojaf
+Description: Using Monaco Editor as a Syntax Highlighter.
+
+***
+
 
 ```js
 import loader from "https://esm.sh/@monaco-editor/loader@1.4.0"
